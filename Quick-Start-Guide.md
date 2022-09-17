@@ -62,7 +62,7 @@ When we want to use it we do
         ExampleClass example = new ExampleClass(calc);
     }
 
-but if we have a lot of dependencies it is not so easy to initialise so NDinject inversion of control container can do such work for you
+but if we have a lot of dependencies it is not so easy to initialize so NDinject inversion of control container can do such work for you
 
     public static void main(Args _args)
     {
