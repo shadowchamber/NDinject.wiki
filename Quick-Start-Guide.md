@@ -62,15 +62,15 @@ When we want to use it we do
         ExampleClass example = new ExampleClass(calc);
     }
 
-but if we have a lot of dependencies it is not so easy to initialize so NDinject inversion of control container can do such work for you
+but if we have a lot of dependencies it is not so easy to initialize so InjectND inversion of control container can do such work for you
 
     public static void main(Args _args)
     {
-        var ioc = new NDinject()
+        var ioc = InjectDN::construct()
                     .withBound(classStr(IExampleCalcClass), classStr(ExampleCalcClass))
                     .withSelfBound(classStr(ExampleClass));
 
         ExampleClass example = ioc.get(classStr(ExampleClass));
     }
 
-you even can omit registration (using withBound methods) if you have only one implementation of the interface (except mocks which names ended with 'Mock') but I'd recommend to set bindings manually if starting time is critical for you cause if you omit binding NDinject will find implementation automatically which could take some time
+you even can omit registration (using withBound methods) if you have only one implementation of the interface (except mocks which names ended with 'Mock') but I'd recommend to set bindings manually if starting time is critical for you cause if you omit binding InjectND will find implementation automatically which could take some time
